@@ -9,8 +9,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.6.0",
-    "astro": "^7.4.7"
+    "@astrojs/sitemap": "^3.7.7",
+    "astro": "^7.4.14"
   },
   "allowScripts": {
     "sharp@0.35.6": true
